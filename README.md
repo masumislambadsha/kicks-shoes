@@ -4,11 +4,13 @@ A modern, responsive e-commerce platform built with Next.js 16, featuring smooth
 
 ## 🎯 Project Overview
 
-This project is a frontend implementation of a sneaker e-commerce store, translating Figma designs into a fully functional web application. It features product browsing, detailed product views, category navigation, and a complete shopping cart experience.
+This project is a frontend implementation of a sneaker e-commerce store, translating Figma designs into a fully functional web application. It features product browsing, detailed product views, category navigation, and a complete shopping cart experience. It was built as a frontend take-home assessment for Zavisoft.
 
 ## 🚀 Live Demo
 
-**Live URL:** [Add your deployment URL here]
+**Live URL:** [kicks-store-io.vercel.app](https://kicks-store-io.vercel.app)
+
+![KICKS home page](docs/screenshots/home.jpg)
 
 ## ✨ Features
 
@@ -22,6 +24,7 @@ This project is a frontend implementation of a sneaker e-commerce store, transla
 - 🏷️ Category browsing with carousel navigation
 - ⚡ Loading, error, and empty states for all API calls
 - 💾 Cart persistence using localStorage
+- ❤️ Wishlist page
 - 🎭 Toast notifications for user actions
 
 ## 🛠️ Tech Stack
@@ -59,6 +62,8 @@ This project is a frontend implementation of a sneaker e-commerce store, transla
 │   ├── products/
 │   │   └── [id]/
 │   │       └── page.tsx     # Product detail page
+│   ├── wishlist/
+│   │   └── page.tsx         # Saved products
 │   ├── layout.tsx           # Root layout with providers
 │   ├── page.tsx             # Home page
 │   └── globals.css          # Global styles
@@ -127,7 +132,7 @@ npm start
 
 ## 🎨 Key Features Implementation
 
-### 1. Shopping Cart (Bonus Feature)
+### 1. Shopping Cart
 
 - Add/remove products
 - Update quantities
@@ -136,7 +141,7 @@ npm start
 - Persistent cart using localStorage
 - Order summary with delivery fee calculation
 
-### 2. Animations (Bonus Feature)
+### 2. Animations
 
 - Smooth scroll using Lenis
 - GSAP scroll-triggered animations
@@ -166,7 +171,7 @@ npm start
 - Responsive design follows mobile-first approach
 - Accessibility features included (aria-labels, semantic HTML)
 
-## 🎯 Task Completion Checklist
+## ✅ What's Implemented
 
 - ✅ Next.js framework with App Router
 - ✅ TypeScript implementation
@@ -178,23 +183,21 @@ npm start
 - ✅ Category integration
 - ✅ Responsive design (mobile + desktop)
 - ✅ Loading/Error/Empty states
-- ✅ **BONUS:** Cart page with full functionality
-- ✅ **BONUS:** GSAP + Lenis animations
+- ✅ Cart page with full functionality
+- ✅ GSAP + Lenis animations
 - ✅ Clean component architecture
-- ✅ Meaningful commit history
 
 ## 🐛 Known Issues / Future Improvements
 
 - Category page routes need implementation
 - Search functionality can be added
 - User authentication can be integrated
-- Wishlist feature can be added
 - Product filtering and sorting
 
 ## 👨‍💻 Author
 
-**Zavisoft Frontend Task Submission**
+**Masum Islam Badsha** · [Portfolio](https://masumislambadsha.com) · [LinkedIn](https://www.linkedin.com/in/masum-islam-badsha)
 
-## 📄 License
+## 📄 Credits
 
-This project is created for the Zavisoft frontend assessment task.
+Built as a frontend take-home assessment for Zavisoft. Product and category data come from the [Platzi Fake Store API](https://fakeapi.platzi.com/).
